@@ -35,7 +35,7 @@
     "@nx/next": "^23.3.0",
     "@nx/playwright": "23.3.0",
     "@nx/react": "^23.3.0",
-    "@nx/web": "^23.3.0",
+    "@nx/web": "^24.1.1",
     "@nx/workspace": "^24.0.6",
     "@playwright/test": "^1.62.1",
     "@swc-node/core": "^1.14.1",
