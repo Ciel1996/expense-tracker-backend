@@ -33,7 +33,7 @@
     "@nx/jest": "23.3.0",
     "@nx/js": "23.3.0",
     "@nx/next": "^23.3.0",
-    "@nx/playwright": "23.3.0",
+    "@nx/playwright": "24.1.1",
     "@nx/react": "^23.3.0",
     "@nx/web": "^23.3.0",
     "@nx/workspace": "^24.0.6",
